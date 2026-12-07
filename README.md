@@ -6,7 +6,7 @@ Solución de la **Práctica Calificada 1** del curso *Machine Learning para CCSS
 
 | Archivo | Descripción |
 |---|---|
-| `PC1_Diplomatura_2026_solucion.ipynb` | Notebook con la solución (Ejercicio 1: Descenso de Gradiente) |
+| `PC1_Diplomatura_2026_solucion.ipynb` | Notebook con la solución: 1. Descenso de Gradiente; 2. Preprocesamiento y análisis exploratorio; 3. Modelos de clasificación y regresión |
 | `empleo_informalidad_peru.csv` | Base de datos para los ejercicios 2 y 3 |
 | `requirements.txt` | Librerías necesarias para ejecutar el notebook |
 
@@ -19,6 +19,7 @@ Versión de Python: **3.12**
 | [NumPy](https://numpy.org/) | 2.5.5 | Cálculo numérico: función $f(x, y)$, gradiente, regla de actualización del descenso de gradiente, malla para el gráfico de contorno (`np.meshgrid`), distancias (`np.linalg.norm`) y valores propios de la Hessiana (`np.linalg.eigvalsh`) |
 | [pandas](https://pandas.pydata.org/) | 3.1.2 | Tablas comparativas de las trayectorias y de los resultados para cada tasa de aprendizaje (`DataFrame`) |
 | [Matplotlib](https://matplotlib.org/) | 3.11.2 | Gráficos de contorno (`contour`), trayectorias con flechas (`quiver`) y curva de convergencia en escala logarítmica (`semilogy`) |
+| [scikit-learn](https://scikit-learn.org/) | 1.9.1 | Punto 3: división entrenamiento/prueba (`train_test_split`), `LogisticRegression`, `LinearRegression` y métricas (`accuracy_score`, `precision_score`, `recall_score`, `f1_score`, `classification_report`, `confusion_matrix`, `mean_squared_error`, `r2_score`) |
 | [ipykernel](https://ipython.readthedocs.io/) | 7.4.0 | Kernel de Python que permite ejecutar las celdas del notebook en VS Code o Jupyter |
 
 ## Cómo crear el entorno
